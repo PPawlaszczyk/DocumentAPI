@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DocumentAPI.Api/DocumentAPI.Api.csproj" />
+  <Project Path="DocumentAPI.Application/DocumentAPI.Application.csproj" />
+  <Project Path="DocumentAPI.Domain/DocumentAPI.Domain.csproj" />
+  <Project Path="DocumentAPI.Infrastructure/DocumentAPI.Infrastructure.csproj" />
+</Solution>
