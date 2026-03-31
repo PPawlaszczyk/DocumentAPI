@@ -1,0 +1,25 @@
+[
+  {
+    "DescriptiveNo": "INV/2024/001",
+    "Kind": 0,
+    "Items": [
+      { "ArticleName": "Laptop", "TaxRate": 23, "NetValue": 3500 },
+      { "ArticleName": "Mouse", "TaxRate": 23, "NetValue": 50 }
+    ]
+  },
+  {
+    "DescriptiveNo": "REC/2024/042",
+    "Kind": 1,
+    "Items": [
+      { "ArticleName": "Keyboard", "TaxRate": 23, "NetValue": 150 },
+      { "ArticleName": "USB Cable", "TaxRate": 23, "NetValue": 15 }
+    ]
+  },
+  {
+    "DescriptiveNo": "RET/2024/005",
+    "Kind": 2,
+    "Items": [
+      { "ArticleName": "Faulty RAM", "TaxRate": 23, "NetValue": -200 }
+    ]
+  }
+]
