@@ -1,0 +1,6 @@
+@DocumentAPI.Api_HostAddress = http://localhost:5027
+
+GET {{DocumentAPI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
